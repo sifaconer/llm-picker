@@ -33,7 +33,7 @@ El trabajo pesado lo hace el router de llama.app:
 ## Requisitos
 
 - El CLI de llama.app (`curl -LsSf https://llama.app/install.sh | sh`), que deja `llama` en el `PATH`.
-- Go 1.22 o superior para compilar.
+- Go 1.27 o superior para compilar.
 
 ## Instalación
 
