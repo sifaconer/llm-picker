@@ -143,6 +143,7 @@ func readPresets() ([]preset, error) {
 			}
 			comments = nil
 		default:
+			comments = nil // a key line breaks the run: comments above it were about the key
 			if k, v, ok := strings.Cut(line, "="); ok && len(out) > 0 && strings.TrimSpace(k) == "model" {
 				out[len(out)-1].File = strings.TrimSpace(v)
 			}
