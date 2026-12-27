@@ -15,6 +15,8 @@ llm  ·  modelos locales en http://localhost:9931
 ↑/↓ mover · enter cargar · d descargar · D descargar todo · q salir
 ```
 
+Los presets de ejemplo salen de un benchmark de 15 modelos y 4 runtimes: [local-llm-bench](https://github.com/sifaconer/local-llm-bench), con su [reporte](https://sifaconer.github.io/local-llm-bench/). Ahí se explica por qué cada modelo lleva sus flags (por ejemplo, `ubatch-size = 4096` para Qwen4 o el thinking apagado).
+
 ## Cómo funciona
 
 El trabajo pesado lo hace el router de llama.app:
